@@ -5,7 +5,7 @@
 # ============================================================================
 
 # https://github.com/open-webui/open-terminal/blob/main/Dockerfile.slim
-FROM ghcr.io/open-webui/open-terminal:0.18.8-slim
+FROM ghcr.io/open-webui/open-terminal:0.18.9-slim
 
 USER root
 
